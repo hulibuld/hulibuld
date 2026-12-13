@@ -1,14 +1,11 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/hulibuld/hulibuld/main/assets/hero.svg" width="100%" alt="像素头像与流动等高线" />
+  <picture>
+    <source srcset="https://raw.githubusercontent.com/hulibuld/hulibuld/main/assets/hero.webp" type="image/webp" />
+    <img src="https://raw.githubusercontent.com/hulibuld/hulibuld/main/assets/hero.gif" width="100%" alt="钱禹舟 · 一个会写的技术人" />
+  </picture>
 </div>
 
 <div align="center">
-
-# 你好，我是钱禹舟
-
-### 一个会写的技术人 —— 写得清楚，也造得出来。
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=dc8237&width=600&lines=%E4%B8%80%E4%B8%AA%E4%BC%9A%E5%86%99%E7%9A%84%E6%8A%80%E6%9C%AF%E4%BA%BA;%E5%86%99%E5%BE%97%E6%B8%85%E6%A5%9A%EF%BC%8C%E4%B9%9F%E9%80%A0%E5%BE%97%E5%87%BA%E6%9D%A5;%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3%20%C3%97%20%E9%81%A5%E6%84%9F%20%C3%97%20GIS;9%20%E4%B8%AA%E6%8F%92%E4%BB%B6%20%C2%B7%2010%20%E4%B8%AA%E8%BD%AF%E4%BB%B6%20%C2%B7%204%20%E4%B8%AA%E7%AB%99%E7%82%B9&center=true&vCenter=true&duration=2000" />
 
 ![访客](https://komarev.com/ghpvc/?username=hulibuld&style=flat-square&label=%E8%AE%BF%E5%AE%A2&color=dc8237)
 ![公开仓库](https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-24-231c1d?style=flat-square)
