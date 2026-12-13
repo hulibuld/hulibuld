@@ -1,18 +1,24 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/hulibuld/hulibuld/main/assets/hero.svg" width="100%" alt="像素头像与流动等高线" />
+</div>
+
+<div align="center">
 
 # 你好，我是钱禹舟
 
 ### 一个会写的技术人 —— 写得清楚，也造得出来。
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=E4551E&width=600&lines=%E4%B8%80%E4%B8%AA%E4%BC%9A%E5%86%99%E7%9A%84%E6%8A%80%E6%9C%AF%E4%BA%BA;%E5%86%99%E5%BE%97%E6%B8%85%E6%A5%9A%EF%BC%8C%E4%B9%9F%E9%80%A0%E5%BE%97%E5%87%BA%E6%9D%A5;%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3%20%C3%97%20%E9%81%A5%E6%84%9F%20%C3%97%20GIS;9%20%E4%B8%AA%E6%8F%92%E4%BB%B6%20%C2%B7%2010%20%E4%B8%AA%E8%BD%AF%E4%BB%B6%20%C2%B7%204%20%E4%B8%AA%E7%AB%99%E7%82%B9&center=true&vCenter=true&duration=2000" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=dc8237&width=600&lines=%E4%B8%80%E4%B8%AA%E4%BC%9A%E5%86%99%E7%9A%84%E6%8A%80%E6%9C%AF%E4%BA%BA;%E5%86%99%E5%BE%97%E6%B8%85%E6%A5%9A%EF%BC%8C%E4%B9%9F%E9%80%A0%E5%BE%97%E5%87%BA%E6%9D%A5;%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3%20%C3%97%20%E9%81%A5%E6%84%9F%20%C3%97%20GIS;9%20%E4%B8%AA%E6%8F%92%E4%BB%B6%20%C2%B7%2010%20%E4%B8%AA%E8%BD%AF%E4%BB%B6%20%C2%B7%204%20%E4%B8%AA%E7%AB%99%E7%82%B9&center=true&vCenter=true&duration=2000" />
 
-![访客](https://komarev.com/ghpvc/?username=hulibuld&style=flat-square&label=%E8%AE%BF%E5%AE%A2&color=E4551E)
-![公开仓库](https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-23-E4551E?style=flat-square)
-![npm 包](https://img.shields.io/badge/npm%20%E5%8C%85-11-E4551E?style=flat-square)
-![npm 月下载](https://img.shields.io/badge/npm%20%E6%9C%88%E4%B8%8B%E8%BD%BD-1.45w%2B-2ea44f?style=flat-square)
-![累计 Star](https://img.shields.io/badge/%E7%B4%AF%E8%AE%A1%20Star-50-f1c40f?style=flat-square)
+![访客](https://komarev.com/ghpvc/?username=hulibuld&style=flat-square&label=%E8%AE%BF%E5%AE%A2&color=dc8237)
+![公开仓库](https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-24-231c1d?style=flat-square)
+![npm 包](https://img.shields.io/badge/npm%20%E5%8C%85-11-6c8655?style=flat-square)
+![npm 月下载](https://img.shields.io/badge/npm%20%E6%9C%88%E4%B8%8B%E8%BD%BD-1.45w%2B-6c8655?style=flat-square)
+![累计 Star](https://img.shields.io/badge/%E7%B4%AF%E8%AE%A1%20Star-50-dc8237?style=flat-square)
 
-*数据快照 2026-12-13：公开仓库 23 个 · npm 包 11 个 · 上月下载 14,525 次 · 累计 50 star*
+<img src="https://skillicons.dev/icons?i=js,python,java,kotlin,swift,cs,html&perline=7&theme=dark" alt="技术栈" />
+
+*数据快照 2026-12-14：公开仓库 24 个 · npm 包 11 个 · 上月下载 14,525 次 · 累计 50 star*
 
 </div>
 
@@ -36,9 +42,9 @@
 
 | | |
 |:---|:---|
-| **01** · [**dsh-get-it-for-free**](https://github.com/hulibuld/dsh-get-it-for-free)<br>把十家免费模型渠道接进同一个工具，凭据隔离，纯本地运行。<br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![月下载](https://img.shields.io/npm/dm/dsh-get-it-for-free?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f) ![★](https://img.shields.io/github/stars/hulibuld/dsh-get-it-for-free?style=flat-square&label=%E2%98%85&color=f1c40f) | **02** · [**dsh-reading**](https://github.com/hulibuld/dsh-reading)<br>在对话工具里读完整本书，划线不丢位置。<br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![月下载](https://img.shields.io/npm/dm/dsh-reading?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f) ![★](https://img.shields.io/github/stars/hulibuld/dsh-reading?style=flat-square&label=%E2%98%85&color=f1c40f) |
-| **03** · [**dsh-hover-dict**](https://github.com/hulibuld/dsh-hover-dict)<br>点选英文单词看释义、划选短语看翻译，生词本与词根词缀都在本地。<br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![月下载](https://img.shields.io/npm/dm/dsh-hover-dict?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f) ![★](https://img.shields.io/github/stars/hulibuld/dsh-hover-dict?style=flat-square&label=%E2%98%85&color=f1c40f) | **04** · [**dsh-lifecard**](https://github.com/hulibuld/dsh-lifecard)<br>把认识的人和虚构角色写成档案，数据是你自己文件夹里的一组 Markdown。<br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![月下载](https://img.shields.io/npm/dm/dsh-lifecard?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f) ![★](https://img.shields.io/github/stars/hulibuld/dsh-lifecard?style=flat-square&label=%E2%98%85&color=f1c40f) |
-| **05** · [**xiaohao-archive**](https://github.com/hulibuld/xiaohao-archive)<br>浙江各县地质灾害隐患点「核销公告」的可检索公开数据档案站。<br>![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![★](https://img.shields.io/github/stars/hulibuld/xiaohao-archive?style=flat-square&label=%E2%98%85&color=f1c40f) | **06** · [**Life**](https://github.com/hulibuld/Life)<br>把步数、睡眠、专注和待办收进一个安卓原生的成长 App。<br>![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![★](https://img.shields.io/github/stars/hulibuld/Life?style=flat-square&label=%E2%98%85&color=f1c40f) |
+| **01** · [**dsh-get-it-for-free**](https://github.com/hulibuld/dsh-get-it-for-free)<br>把十家免费模型渠道接进同一个工具，凭据隔离，纯本地运行。<br>![JavaScript](https://img.shields.io/badge/-JavaScript-231c1d?style=flat-square&logo=javascript&logoColor=F7DF1E) ![月下载](https://img.shields.io/npm/dm/dsh-get-it-for-free?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655) ![★](https://img.shields.io/github/stars/hulibuld/dsh-get-it-for-free?style=flat-square&label=%E2%98%85&color=dc8237) | **02** · [**dsh-reading**](https://github.com/hulibuld/dsh-reading)<br>在对话工具里读完整本书，划线不丢位置。<br>![JavaScript](https://img.shields.io/badge/-JavaScript-231c1d?style=flat-square&logo=javascript&logoColor=F7DF1E) ![月下载](https://img.shields.io/npm/dm/dsh-reading?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655) ![★](https://img.shields.io/github/stars/hulibuld/dsh-reading?style=flat-square&label=%E2%98%85&color=dc8237) |
+| **03** · [**dsh-hover-dict**](https://github.com/hulibuld/dsh-hover-dict)<br>点选英文单词看释义、划选短语看翻译，生词本与词根词缀都在本地。<br>![JavaScript](https://img.shields.io/badge/-JavaScript-231c1d?style=flat-square&logo=javascript&logoColor=F7DF1E) ![月下载](https://img.shields.io/npm/dm/dsh-hover-dict?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655) ![★](https://img.shields.io/github/stars/hulibuld/dsh-hover-dict?style=flat-square&label=%E2%98%85&color=dc8237) | **04** · [**dsh-lifecard**](https://github.com/hulibuld/dsh-lifecard)<br>把认识的人和虚构角色写成档案，数据是你自己文件夹里的一组 Markdown。<br>![JavaScript](https://img.shields.io/badge/-JavaScript-231c1d?style=flat-square&logo=javascript&logoColor=F7DF1E) ![月下载](https://img.shields.io/npm/dm/dsh-lifecard?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655) ![★](https://img.shields.io/github/stars/hulibuld/dsh-lifecard?style=flat-square&label=%E2%98%85&color=dc8237) |
+| **05** · [**xiaohao-archive**](https://github.com/hulibuld/xiaohao-archive)<br>浙江各县地质灾害隐患点「核销公告」的可检索公开数据档案站。<br>![HTML](https://img.shields.io/badge/-HTML-231c1d?style=flat-square&logo=html5&logoColor=E34F26) ![★](https://img.shields.io/github/stars/hulibuld/xiaohao-archive?style=flat-square&label=%E2%98%85&color=dc8237) | **06** · [**Life**](https://github.com/hulibuld/Life)<br>把步数、睡眠、专注和待办收进一个安卓原生的成长 App。<br>![Kotlin](https://img.shields.io/badge/-Kotlin-231c1d?style=flat-square&logo=kotlin&logoColor=7F52FF) ![★](https://img.shields.io/github/stars/hulibuld/Life?style=flat-square&label=%E2%98%85&color=dc8237) |
 
 ---
 
@@ -47,11 +53,11 @@
 **对话工具插件**
 
 - [dsh-butler](https://github.com/hulibuld/dsh-butler) — 宿主侧命令与工单存储，浏览器侧八种可拖可缩小组件。
-- [dsh-sort-out-the-thoughts](https://github.com/hulibuld/dsh-sort-out-the-thoughts) — 一个开关进入「梳理 → 批判 → 调研」三段，把模糊想法推成成稿。 ![月下载](https://img.shields.io/npm/dm/dsh-sort-out-the-thoughts?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f)
-- [dsh-refresh-restart](https://github.com/hulibuld/dsh-refresh-restart) — 界面左上角补「刷新」「重启」两个按钮。 ![月下载](https://img.shields.io/npm/dm/dsh-refresh-restart?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f)
-- [dsh-pet-cuteness-plugin](https://github.com/hulibuld/dsh-pet-cuteness-plugin) — 给桌面右下角那只鲸鱼娘配上人格、台词与日记。 ![月下载](https://img.shields.io/npm/dm/dsh-pet-cuteness-plugin?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f)
-- [dsh-salary-flap](https://github.com/hulibuld/dsh-salary-flap) — 翻牌工资看板，每 2 秒结算一次今天赚了多少，纯前端不联网。 ![月下载](https://img.shields.io/npm/dm/dsh-salary-flap?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f)
-- [dsh-gitdeck](https://github.com/hulibuld/dsh-gitdeck) — 连接 GitHub 账号：建仓库、传文件、改代码、读 PR 与 Actions。 ![月下载](https://img.shields.io/npm/dm/dsh-gitdeck?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=2ea44f)
+- [dsh-sort-out-the-thoughts](https://github.com/hulibuld/dsh-sort-out-the-thoughts) — 一个开关进入「梳理 → 批判 → 调研」三段，把模糊想法推成成稿。 ![月下载](https://img.shields.io/npm/dm/dsh-sort-out-the-thoughts?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655)
+- [dsh-refresh-restart](https://github.com/hulibuld/dsh-refresh-restart) — 界面左上角补「刷新」「重启」两个按钮。 ![月下载](https://img.shields.io/npm/dm/dsh-refresh-restart?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655)
+- [dsh-pet-cuteness-plugin](https://github.com/hulibuld/dsh-pet-cuteness-plugin) — 给桌面右下角那只鲸鱼娘配上人格、台词与日记。 ![月下载](https://img.shields.io/npm/dm/dsh-pet-cuteness-plugin?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655)
+- [dsh-salary-flap](https://github.com/hulibuld/dsh-salary-flap) — 翻牌工资看板，每 2 秒结算一次今天赚了多少，纯前端不联网。 ![月下载](https://img.shields.io/npm/dm/dsh-salary-flap?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655)
+- [dsh-gitdeck](https://github.com/hulibuld/dsh-gitdeck) — 连接 GitHub 账号：建仓库、传文件、改代码、读 PR 与 Actions。 ![月下载](https://img.shields.io/npm/dm/dsh-gitdeck?style=flat-square&label=%E6%9C%88%E4%B8%8B%E8%BD%BD&color=6c8655)
 
 **安卓原生**
 
@@ -88,24 +94,25 @@
 
 ---
 
-## 技术栈
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-
----
-
 ## 当前方向
 
 - **地灾与遥感** —— 滇池 P1 已立项：GEE 上 13 期 Landsat 时序，计划书完成待执行；下一个真项目是安宁校区周边地形与汇水分析。
 - **写作** —— 野草文学奖已投出散文《萤石》与长诗《印石》；长篇《登记》已定稿。
 - **工具** —— 插件持续迭代，每个都带版本记录和交接文档。
 - **自学** —— 遥感原理、线性代数、概率统计。
+
+---
+
+## 贡献图
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hulibuld/hulibuld/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/hulibuld/hulibuld/output/snake.svg" alt="贡献图" />
+  </picture>
+</div>
+
+*每月 1 日自动重新生成。*
 
 ---
 
